@@ -6,7 +6,7 @@ channels:
   - conda-forge
 
 dependencies:
-  - python=3.12.11                 # https://pyreadiness.org/3.12
+  - python=3.12.11                 # https://pyreadiness.org/3.10
   - uv=0.8.13                      # https://github.com/astral-sh/uv
   - pip:
     - rpaframework==31.0.0        # https://rpaframework.org/releasenotes.html
