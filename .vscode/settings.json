@@ -1,5 +1,5 @@
 {
     "python.analysis.extraPaths": [
-        "/home/costad/code/robocorp_certification/inhuman-insurance-inc-ais-robot/."
+        "/home/costad/code/robocorp_certification/inhuman-insurance-inc-ais-robot/inhuman-insurance-inc-ais-robot/."
     ]
 }
